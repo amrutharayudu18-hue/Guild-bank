@@ -1,4 +1,4 @@
-# UOI Guild Bank — K:2087
+
 
 A small private ledger/dashboard for manually tracking guild resource requests and transfers.
 It does **not** connect to Lords Mobile, automate gameplay, collect passwords/tokens, or send resources.
